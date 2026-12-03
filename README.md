@@ -596,9 +596,9 @@ theirLabel.Text = string.format("Their offer: %d", theirTotal)
 yourLabel.Text  = string.format("Your offer: %d", yourTotal)
 local diff = theirTotal - yourTotal
 if theirTotal == 0 and yourTotal == 0 then
-resultLabel.Text = "НЕ ТРЕЙДИТСЯ НА НОВИЕ ГОДЛИ!"
+resultLabel.Text = "supreme values"
 resultLabel.TextColor3 = Color3.fromRGB(180, 180, 180)
-statusLabel.Text = "НЕ ТРЕЙДИТСЯ НА НОВИЕ ГОДЛИ!"
+statusLabel.Text = "supreme values"
 elseif diff > 0 then
 resultLabel.Text = string.format("+%d  (В Плюсе👍)", diff)
 resultLabel.TextColor3 = Color3.fromRGB(60, 220, 90)
