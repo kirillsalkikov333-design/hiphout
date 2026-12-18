@@ -49,7 +49,6 @@ end
 -- БАЗА ЗБРОЇ
 -- =====================================================================
 local ITEM_DATABASE = {
-	-- LEGENDARY
 		-- LEGENDARY
 	["latte (gun)"]        = { value = 140, rarity = "Legendary" },
 	["latte (knife)"]      = { value = 140, rarity = "Legendary" },
@@ -93,12 +92,12 @@ local ITEM_DATABASE = {
 	-- RARE
     ["cane (knife)"]        = { value = 120, rarity = "Legendary" },
 -- GODLY
-	["traveler's gun"]     = { value = 4600, rarity = "Godly" },
-	["evergun"]            = { value = 3500, rarity = "Godly" },
-	["evergreen"]          = { value = 2900, rarity = "Godly" },
-	["constellation"]      = { value = 2550, rarity = "Godly" },
+	["traveler's gun"]     = { value = 4200, rarity = "Godly" },
+	["evergun"]            = { value = 3450, rarity = "Godly" },
+	["evergreen"]          = { value = 2850, rarity = "Godly" },
+	["constellation"]      = { value = 2525, rarity = "Godly" },
 	["turkey"]             = { value = 1950, rarity = "Godly" },
-	["vampire's gun"]      = { value = 1625, rarity = "Godly" },
+	["vampire's gun"]      = { value = 1600, rarity = "Godly" },
 	["alienbeam"]          = { value = 1875, rarity = "Godly" },
 	["raygun"]             = { value = 1850, rarity = "Godly" },
 	["darkshot"]           = { value = 1450, rarity = "Godly" },
@@ -120,13 +119,13 @@ local ITEM_DATABASE = {
 	["heart wand"]         = { value = 340,  rarity = "Godly" },
 	["blizzard"]           = { value = 250,  rarity = "Godly" },
 	["snowstorm"]          = { value = 250,  rarity = "Godly" },
-	["ocean"]              = { value = 240,  rarity = "Godly" },
+	["ocean"]              = { value = 235,  rarity = "Godly" },
 	["flowerwood gun"]     = { value = 240,  rarity = "Godly" },
-	["waves"]              = { value = 235,  rarity = "Godly" },
+	["waves"]              = { value = 230,  rarity = "Godly" },
 	["flowerwood"]         = { value = 235,  rarity = "Godly" },
-	["snow dagger"]        = { value = 185,  rarity = "Godly" },
-	["treat"]              = { value = 185,  rarity = "Godly" },
-	["sweet"]              = { value = 180,  rarity = "Godly" },
+	["snow dagger"]        = { value = 200,  rarity = "Godly" },
+	["treat"]              = { value = 200,  rarity = "Godly" },
+	["sweet"]              = { value = 195,  rarity = "Godly" },
 	["bat"]                = { value = 165,  rarity = "Godly" },
 	["embersickle"]        = { value = 125,  rarity = "Godly" },
 	["borealis"]           = { value = 130,  rarity = "Godly" },
@@ -222,9 +221,9 @@ local ITEM_DATABASE = {
 	["orange seer"]        = { value = 2,    rarity = "Godly" },
 	["yellow seer"]        = { value = 2,    rarity = "Godly" },
 -- ANCIENT
-["gingerscope"]        = { value = 17250, rarity = "Ancient" },
-["traveler's axe"]     = { value = 7100,  rarity = "Ancient" },
-["celestial"]          = { value = 2050,  rarity = "Ancient" },
+["gingerscope"]        = { value = 16500, rarity = "Ancient" },
+["traveler's axe"]     = { value = 6500,  rarity = "Ancient" },
+["celestial"]          = { value = 1950,  rarity = "Ancient" },
 ["vampire's axe"]      = { value = 1200,  rarity = "Ancient" },
 ["emberbow"]           = { value = 525,   rarity = "Ancient" },
 ["emberscythe"]        = { value = 525,   rarity = "Ancient" },
@@ -253,14 +252,14 @@ local ITEM_DATABASE = {
 -- БАЗА ХРОМ
 -- =====================================================================
 local CHROMA_DATABASE = {
-["traveler's gun"] = 135000, ["evergun"] = 52000, ["evergreen"] = 42000,
-["bauble"] = 32000, ["constellation"] = 28500, ["vampire's gun"] = 24000,
-["alienbeam"] = 19500, ["raygun"] = 12500, ["emberscythe"] = 6250, ["sunrise"] = 8500,
-["snowcannon"] = 7750, ["sunset"] = 5500, ["emberbow"] = 4750, ["blizzard"] = 5500,
+["traveler's gun"] = 135000, ["evergun"] = 52000, ["evergreen"] = 43000,
+["bauble"] = 30000, ["constellation"] = 27500, ["vampire's gun"] = 24000,
+["alienbeam"] = 19500, ["raygun"] = 12500, ["emberscythe"] = 6500, ["sunrise"] = 8900,
+["snowcannon"] = 7750, ["sunset"] = 6250, ["emberbow"] = 4750, ["blizzard"] = 5500,
 ["snowstorm"] = 4250, ["heart wand"] = 3500, ["watergun"] = 2300,
 ["snow dagger"] = 2350, ["icecream"] = 1400, ["ornament"] = 1875,
-["treat"] = 1775, ["sweet"] = 1725, ["immortal"] = 1100, ["mortal"] = 1100,
-["embersickle"] = 1550, ["sands"] = 850, ["beachy"] = 800,
+["treat"] = 1775, ["sweet"] = 1725, ["immortal"] = 1250, ["mortal"] = 1225,
+["embersickle"] = 1350, ["sands"] = 850, ["beachy"] = 800,
 ["darkbringer"] = 65, ["lightbringer"] = 60, ["luger"] = 50,
 ["candleflame"] = 40, ["laser"] = 40, ["elderwood blade"] = 37,
 ["deathshard"] = 33, ["swirly gun"] = 35, ["cookiecane"] = 32,
